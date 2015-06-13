@@ -1,4 +1,4 @@
-Welcome to the scientificCaluculator wiki!
+## 関数電卓
 
 動作環境:Android4.0
 作成日：2013/5/12

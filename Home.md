@@ -1,6 +1,7 @@
 Welcome to the scientificCaluculator wiki!
 
 動作環境:Android4.0
+作成日：2013/5/12
 
 名前の通り、関数電卓です。
 できること

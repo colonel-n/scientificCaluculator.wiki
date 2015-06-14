@@ -11,3 +11,5 @@
 * ()をつけた計算
 * 平方根
 * 対数
+
+![クラス図](wiki/images/class_chart.png)

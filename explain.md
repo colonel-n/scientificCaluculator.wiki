@@ -12,4 +12,4 @@
 * 平方根
 * 対数
 
-![クラス図](scientificCaluculator.wiki/images/class_chart.png)
+![クラス図](https://cloud.githubusercontent.com/assets/12837477/8148940/96accbaa-12ed-11e5-9ac1-100c434fe409.png)
